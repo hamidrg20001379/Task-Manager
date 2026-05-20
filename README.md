@@ -65,14 +65,11 @@ npm run preview
 
 > بعداً اسکرین‌شات‌ها را داخل پوشه `images/` (یا `screenshots/`) قرار دهید و لینک‌های زیر را به‌روزرسانی کنید.
 
+
 ### دسکتاپ
 
-![نمای برد در دسکتاپ](./images/desktop-board-view.png)
+![نمای کلی پروژه](./images/overview.png)
 
-### موبایل
+![حالت تاریک رابط کاربری](./images/night-mode.png)
 
-![نمای برد در موبایل](./images/mobile-board-view.png)
-
-### جزئیات تسک
-
-![مودال جزئیات تسک](./images/task-details-modal.png)
+![ایجاد تسک جدید](./images/task-creation.png)
